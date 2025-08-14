@@ -1,0 +1,129 @@
+/* Layout */
+.details-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  background: #f9fafc;
+  min-height: 80vh;
+}
+
+/* Sidebar */
+.sidebar {
+  flex: 0 0 260px;
+  background: linear-gradient(180deg, #1976d2, #0d47a1);
+  border-radius: 12px;
+  padding: 20px;
+  color: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.sidebar h3 {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  background: rgba(255,255,255,0.1);
+  transition: all 0.3s ease;
+}
+
+.sidebar li:hover {
+  background: rgba(255,255,255,0.25);
+}
+
+.sidebar li.active {
+  background: white;
+  color: #1976d2;
+  font-weight: bold;
+}
+
+.time-text {
+  font-size: 14px;
+}
+
+/* Content Area */
+.content {
+  flex: 1;
+}
+
+/* Card */
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+  margin-bottom: 20px;
+  color: #1976d2;
+}
+
+/* Form */
+.details-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"] {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.05);
+  transition: all 0.2s ease;
+}
+
+.form-group input:focus {
+  border-color: #1976d2;
+  box-shadow: 0 0 5px rgba(25,118,210,0.4);
+  outline: none;
+}
+
+.form-group input[type="checkbox"] {
+  transform: scale(1.3);
+  margin-top: 5px;
+}
+
+/* Actions */
+.form-actions {
+  margin-top: 15px;
+}
+
+.btn-save {
+  background: #1976d2;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  font-size: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.btn-save:hover {
+  background: #0d47a1;
+  transform: translateY(-1px);
+}

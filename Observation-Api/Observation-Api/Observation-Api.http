@@ -1,0 +1,6 @@
+@Observation_Api_HostAddress = http://localhost:5219
+
+GET {{Observation_Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

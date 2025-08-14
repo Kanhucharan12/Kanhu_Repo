@@ -1,0 +1,48 @@
+.styled-table {
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+  width: 100%;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.styled-table thead tr {
+  background-color: #1976d2;
+  color: #ffffff;
+  text-align: left;
+}
+
+.styled-table th,
+.styled-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #dddddd;
+}
+
+.styled-table tbody tr:nth-child(even) {
+  background-color: #f3f3f3;
+}
+
+.styled-table tbody tr:hover {
+  background-color: #e0f7fa;
+}
+
+.btn-select {
+  padding: 6px 12px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-select:hover {
+  background-color: #0d47a1;
+}
+
+.no-data {
+  padding: 20px;
+  text-align: center;
+  font-weight: bold;
+  color: #777;
+}

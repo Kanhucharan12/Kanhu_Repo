@@ -1,0 +1,46 @@
+<div class="details-container">
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h3>📅 Sampling Times</h3>
+    <ul>
+      <li 
+        *ngFor="let d of datas; index as i" 
+        [class.active]="i === selectedIndex"
+        (click)="svc.selectIndex(i)">
+        <span class="time-text">{{ d.samplingTime | date: 'medium' }}</span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Main Content -->
+  <div class="content">
+    <div class="card">
+      <h3>🔍 Observation Details</h3>
+      <form [formGroup]="form" (ngSubmit)="save()" class="details-form">
+        
+        <!-- Sampling Time -->
+        <div class="form-group">
+          <label>🕒 Sampling Time</label>
+          <input formControlName="samplingTime" type="text" />
+        </div>
+
+        <!-- Properties -->
+        <div formArrayName="properties" *ngIf="properties?.length">
+          <div *ngFor="let prop of properties.controls; index as i" [formGroupName]="i" class="form-group">
+            <label>🏷 {{ prop.get('label')?.value }}</label>
+            <div [ngSwitch]="typeFor(i)">
+              <input *ngSwitchCase="'number'" type="number" formControlName="value" />
+              <input *ngSwitchCase="'boolean'" type="checkbox" formControlName="value" />
+              <input *ngSwitchDefault type="text" formControlName="value" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="form-actions">
+          <button type="submit" class="btn-save">💾 Save Changes</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>

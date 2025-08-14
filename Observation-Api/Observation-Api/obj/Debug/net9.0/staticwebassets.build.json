@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "6rItILX9eW7wNM98n32ESf1WMDoArqiouvoR49SS+6Y=",
+  "Source": "Observation-Api",
+  "BasePath": "_content/Observation-Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,22 @@
+<table class="styled-table" *ngIf="datas?.length">
+  <thead>
+    <tr>
+      <th>Sampling Time</th>
+      <th *ngFor="let h of headers">{{ h }}</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let d of datas; index as i">
+      <td>{{ d.samplingTime | date: 'short' }}</td>
+      <td *ngFor="let h of headers">{{ displayValue(d, h) }}</td>
+      <td>
+        <button class="btn-select" (click)="editRow(i)">Select</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<div *ngIf="!datas?.length" class="no-data">
+  No data available
+</div>
